@@ -2,10 +2,10 @@
 # Titanic Survival Prediction System
 # ============================================================
 print("APP STARTED")
-import tkinter as tk
-from tkinter import ttk, messagebox
-import pandas as pd
-import pickle
+import tkinter as tk  # noqa: E402
+from tkinter import ttk, messagebox  # noqa: E402
+import pandas as pd  # noqa: E402
+import pickle  # noqa: E402
 
 # ============================================================
 # Load Saved Files
